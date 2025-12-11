@@ -1,0 +1,21 @@
+.gallery-container {
+    column-count: 3;
+    column-gap: 1.5rem;
+    width: 100%;
+    max-width: 1400px;
+    padding: 2rem;
+}
+
+@media (max-width: 1024px) {
+    .gallery-container {
+        column-count: 2;
+    }
+}
+
+@media (max-width: 600px) {
+    .gallery-container {
+        column-count: 1;
+        padding: 1rem;
+        gap: 1rem;
+    }
+}
